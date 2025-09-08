@@ -1,3 +1,9 @@
+temper (2022.12.20+deb13u0) stable; urgency=medium
+
+  * Rebuild for trixie.
+
+ -- Richard Kettlewell <rjk@terraraq.uk>  Mon, 08 Sep 2025 23:38:46 +0100
+
 temper (2022.12.20) unstable; urgency=medium
 
   * Service hardening
